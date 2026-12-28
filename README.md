@@ -192,7 +192,7 @@ Results are saved in:
 ## 🔹 Task 1 – Introduction to Transformers
 
 <p align="center">
-  <img src="assets/task1-task1.png" alt="Task 1 - Introduction to Transformers" width="60%">
+  <img src="assets/task1-task1.jpg" alt="Task 1 - Introduction to Transformers" width="60%">
 </p>
 
 ### 🎯 Objective
@@ -285,7 +285,7 @@ Attention allows a model to focus on relevant parts of an input sequence while p
 ## 🔹 Task 3 – Multi-Head Attention & Positional Encoding
 
 <p align="center">
-  <img src="assets/task1-task2.png" alt="Task 1 - Introduction to Transformers" width="50%">
+  <img src="assets/task1-task2.jpg" alt="Task 1 - Introduction to Transformers" width="50%">
 </p>
 
 ### 🎯 Objective
