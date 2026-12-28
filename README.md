@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/transformer-banner.png" alt="Opening the Transformer Banner" width="100%">
+  <img src="assets/transformer-banner.png" alt="Opening the Transformer Banner" width="70%">
 </p>
 
 <p align="center">
@@ -191,6 +191,10 @@ Results are saved in:
 
 ## 🔹 Task 1 – Introduction to Transformers
 
+<p align="center">
+  <img src="assets/task1-task1.png" alt="Task 1 - Introduction to Transformers" width="60%">
+</p>
+
 ### 🎯 Objective
 
 Understand the basic working of Transformer models and explore pretrained models using Hugging Face.
@@ -279,6 +283,10 @@ Attention allows a model to focus on relevant parts of an input sequence while p
 ---
 
 ## 🔹 Task 3 – Multi-Head Attention & Positional Encoding
+
+<p align="center">
+  <img src="assets/task1-task2.png" alt="Task 1 - Introduction to Transformers" width="50%">
+</p>
 
 ### 🎯 Objective
 
