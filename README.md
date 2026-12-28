@@ -14,6 +14,10 @@
 </p>
 
 <p align="center">
+  <img src="assets/transformer-banner.png" alt="Opening the Transformer Banner" width="100%">
+</p>
+
+<p align="center">
   Exploring the architecture behind modern language models through practical experiments and hands-on implementation.
 </p>
 
